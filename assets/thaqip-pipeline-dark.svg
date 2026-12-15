@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="Thaqip 5-Stage Contractual Delivery Protocol">
+  <defs>
+    <linearGradient id="tq-p-pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0" />
+      <stop offset="65%" stop-color="#14B8A6" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#F97316" stop-opacity="1" />
+    </linearGradient>
+    <clipPath id="tq-p-bus">
+      <rect x="68" y="114" width="1064" height="4" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+      .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+      .tq-p-travel { animation: tqBusTravel 7.5s linear infinite; }
+      .tq-p-led-1 { animation: tqStageGlow 7.5s ease-in-out infinite 0s; }
+      .tq-p-led-2 { animation: tqStageGlow 7.5s ease-in-out infinite 1.5s; }
+      .tq-p-led-3 { animation: tqStageGlow 7.5s ease-in-out infinite 3.0s; }
+      .tq-p-led-4 { animation: tqStageGlow 7.5s ease-in-out infinite 4.5s; }
+      .tq-p-led-5 { animation: tqStageGlow 7.5s ease-in-out infinite 6.0s; }
+
+      @keyframes tqBusTravel {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(1120px); }
+      }
+      @keyframes tqStageGlow {
+        0%, 24%, 100% { fill: #14B8A6; opacity: 0.35; }
+        8%, 16% { fill: #F97316; opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .tq-p-travel, .tq-p-led-1, .tq-p-led-2, .tq-p-led-3, .tq-p-led-4, .tq-p-led-5 {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="1200" height="220" fill="#0B1120" />
+  <rect x="1" y="1" width="1198" height="218" fill="none" stroke="#1E293B" stroke-width="2" />
+
+  
+  <line x1="0" y1="42" x2="1200" y2="42" stroke="#1E293B" stroke-width="1" />
+  <text x="32" y="26" class="mono" font-size="10.5" font-weight="600" letter-spacing="2" fill="#94A3B8">
+    PROTOCOL // 05-STAGE CONTRACTUAL EXECUTION PIPELINE
+  </text>
+  <text x="1168" y="26" text-anchor="end" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#14B8A6">
+    MILESTONE-GATED SLA
+  </text>
+
+  
+  <line x1="68" y1="116" x2="1132" y2="116" stroke="#1E293B" stroke-width="2" />
+  <g clip-path="url(#tq-p-bus)">
+    <rect x="68" y="114" width="220" height="4" fill="url(#tq-p-pulse)" class="tq-p-travel" />
+  </g>
+
+  
+  <g transform="translate(68, 66)">
+    <rect width="184" height="114" fill="#111A2E" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="184" height="3" class="tq-p-led-1" fill="#14B8A6" />
+    <text x="16" y="28" class="mono" font-size="11" font-weight="700" fill="#14B8A6">STAGE 01</text>
+    <text x="16" y="54" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Architecture</text>
+    <text x="16" y="76" class="sans" font-size="12" fill="#94A3B8">Core problem dissection</text>
+    <text x="16" y="96" class="mono" font-size="10" fill="#64748B">SPEC · ERD · THREAT MODEL</text>
+  </g>
+
+  
+  <g transform="translate(288, 66)">
+    <rect width="184" height="114" fill="#111A2E" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="184" height="3" class="tq-p-led-2" fill="#14B8A6" />
+    <text x="16" y="28" class="mono" font-size="11" font-weight="700" fill="#14B8A6">STAGE 02</text>
+    <text x="16" y="54" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Milestone Sprints</text>
+    <text x="16" y="76" class="sans" font-size="12" fill="#94A3B8">Fixed-schedule delivery</text>
+    <text x="16" y="96" class="mono" font-size="10" fill="#64748B">CLEAN CODE · CI GATES</text>
+  </g>
+
+  
+  <g transform="translate(508, 66)">
+    <rect width="184" height="114" fill="#111A2E" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="184" height="3" class="tq-p-led-3" fill="#14B8A6" />
+    <text x="16" y="28" class="mono" font-size="11" font-weight="700" fill="#14B8A6">STAGE 03</text>
+    <text x="16" y="54" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Live Sandbox</text>
+    <text x="16" y="76" class="sans" font-size="12" fill="#94A3B8">Real-time client testing</text>
+    <text x="16" y="96" class="mono" font-size="10" fill="#64748B">STAGING · UAT SIGN-OFF</text>
+  </g>
+
+  
+  <g transform="translate(728, 66)">
+    <rect width="184" height="114" fill="#111A2E" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="184" height="3" class="tq-p-led-4" fill="#14B8A6" />
+    <text x="16" y="28" class="mono" font-size="11" font-weight="700" fill="#14B8A6">STAGE 04</text>
+    <text x="16" y="54" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Security &amp; QA</text>
+    <text x="16" y="76" class="sans" font-size="12" fill="#94A3B8">Zero-Trust verification</text>
+    <text x="16" y="96" class="mono" font-size="10" fill="#64748B">RLS · LOAD · PEN-CHECK</text>
+  </g>
+
+  
+  <g transform="translate(948, 66)">
+    <rect width="184" height="114" fill="#111A2E" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="184" height="3" class="tq-p-led-5" fill="#F97316" />
+    <text x="16" y="28" class="mono" font-size="11" font-weight="700" fill="#F97316">STAGE 05</text>
+    <text x="16" y="54" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Managed Release</text>
+    <text x="16" y="76" class="sans" font-size="12" fill="#94A3B8">Zero-downtime rollout</text>
+    <text x="16" y="96" class="mono" font-size="10" fill="#64748B">BACKUPS · FULL HANDOVER</text>
+  </g>
+</svg>
