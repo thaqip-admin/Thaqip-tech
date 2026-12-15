@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-hero-dark.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-hero-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-hero-dark.svg?v=1" alt="Thaqip (ثاقب) — Enterprise Software Architecture, Multi-Tenant SaaS, AI Workflows & Zero-Trust Systems" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-dark.svg?v=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-light.svg?v=1" />
+      <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-dark.svg?v=1" alt="Thaqip (ثاقب) — Enterprise Software Architecture, Multi-Tenant SaaS, AI Workflows & Zero-Trust Systems" width="100%" />
     </picture>
   </a>
 </div>
@@ -80,9 +80,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-pipeline-dark.svg?v=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-pipeline-light.svg?v=1" />
-    <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-pipeline-dark.svg?v=1" alt="Thaqip 5-Stage Contractual Delivery Protocol: Discovery, Sprints, Live Sandbox, Security Audit, Managed Deployment" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-pipeline-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-pipeline-light.svg?v=1" />
+    <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-pipeline-dark.svg?v=1" alt="Thaqip 5-Stage Contractual Delivery Protocol: Discovery, Sprints, Live Sandbox, Security Audit, Managed Deployment" width="100%" />
   </picture>
 </div>
 
@@ -99,9 +99,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-stack-dark.svg?v=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-stack-light.svg?v=1" />
-    <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-stack-dark.svg?v=2" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-light.svg?v=1" />
+    <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=2" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
   </picture>
 </div>
 
@@ -121,9 +121,9 @@
 <div align="center">
   <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-footer-dark.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-footer-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-footer-dark.svg?v=1" alt="Thaqip — Engineered for Zero Downtime" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-dark.svg?v=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-light.svg?v=1" />
+      <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-dark.svg?v=1" alt="Thaqip — Engineered for Zero Downtime" width="100%" />
     </picture>
   </a>
 </div>
