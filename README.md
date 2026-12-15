@@ -1,86 +1,129 @@
 <div align="center">
-
-  <a href="https://thaqip.com">
-    <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqipltd_cover.jpeg" alt="Thaqip Banner" width="100%" />
+  <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-hero-dark.svg?v=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-hero-light.svg?v=1" />
+      <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-hero-dark.svg?v=1" alt="Thaqip (ثاقب) — Enterprise Software Architecture, Multi-Tenant SaaS, AI Workflows & Zero-Trust Systems" width="100%" />
+    </picture>
   </a>
-
-  <h1>ثاقب | Thaqip</h1>
-
-  <a href="https://thaqip.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=0D9488&center=true&vCenter=true&width=780&lines=Smarter+Software.+Stronger+Business.;Enterprise+Web%2C+SaaS+%26+Mobile+Platforms;AI+Workflow+Automation+%26+Zero-Trust+Security;Engineering+Solutions+for+Egypt%2C+KSA%2C+UAE+%26+MENA" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <a href="https://thaqip.com">
-      <img src="https://img.shields.io/badge/Website-thaqip.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://thaqip.com/en">
-      <img src="https://img.shields.io/badge/English_Portal-thaqip.com%2Fen-0D9488?style=for-the-badge&logo=globe&logoColor=white" alt="English Portal" />
-    </a>
-    <a href="mailto:contact@thaqip.com">
-      <img src="https://img.shields.io/badge/Email-contact%40thaqip.com-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://wa.me/201108164147">
-      <img src="https://img.shields.io/badge/WhatsApp-%2B20_110_816_4147-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-    </a>
-  </p>
-
 </div>
 
----
-
-## About Thaqip
-
-At **Thaqip (ثاقب)**, we do more than write code. We dissect the core operational problem first, architect systems built for today's business demands and tomorrow's scale, and ship production-grade software with strict contractual accountability.
-
-Whether launching a scalable SaaS product from zero or modernizing mission-critical enterprise operations, our engineering approach prioritizes **data integrity, Zero-Trust security, sub-second performance, and full client ownership**.
-
----
-
-## Core Engineering Domains
-
-| Domain | Engineering Focus |
-| :--- | :--- |
-| **Web Platforms & Portals** | High-security, high-speed interactive web platforms, multi-tenant SaaS, and enterprise ERP/CRM portals engineered with modern UX standards. |
-| **Mobile Applications** | Modular native and cross-platform iOS & Android applications architected for reliability, offline resilience, and horizontal scale. |
-| **Managed Cloud & VPS** | Dedicated and managed cloud servers with 24/7 security hardening, automated real-time backups, and high-availability deployment pipelines. |
-| **AI Workflow Automation** | Custom AI agents and intelligent workflow integrations that eliminate repetitive operational bottlenecks and reduce human error. |
-| **Cybersecurity & Compliance** | Zero-Trust architecture, end-to-end encryption, strict RBAC/RLS access controls, and data-compliance readiness. |
+<p align="center">
+  <a href="https://thaqip.com"><strong>↗ THAQIP.COM</strong></a>
+  &nbsp;&nbsp;<code>/</code>&nbsp;&nbsp;
+  <a href="https://thaqip.com/en"><strong>↗ ENGLISH PORTAL</strong></a>
+  &nbsp;&nbsp;<code>/</code>&nbsp;&nbsp;
+  <a href="mailto:contact@thaqip.com"><strong>↗ TECHNICAL BRIEF</strong></a>
+  &nbsp;&nbsp;<code>/</code>&nbsp;&nbsp;
+  <a href="https://wa.me/201108164147"><strong>↗ WHATSAPP DIRECT</strong></a>
+</p>
 
 ---
 
-## Technology Stack
+> **ثاقب *(Thaqip)* — Piercing Precision.**
+> We do not start with templates or guesswork. We dissect the core operational bottleneck first, architect production systems engineered for **data integrity, Zero-Trust security, and sub-second execution**, and ship under contractually binding milestones with **100% client code ownership**.
+
+---
+
+### `01` // Engineering Domains & Technical Guarantees
+
+<sub>Select any domain below to inspect architectural standards and deliverables.</sub>
+
+<details open>
+  <summary><strong>01.1 — Enterprise Web Platforms, Multi-Tenant SaaS &amp; ERP/CRM Portals</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Custom-Built Architecture:</strong> Engineered from the ground up for domain-specific business logic—zero bloated templates or fragile plugin chains.</li>
+    <li><strong>Financial &amp; Data Integrity:</strong> Strict ACID transactions, idempotent API mutations, immutable audit ledgers, and integer/decimal financial precision.</li>
+    <li><strong>Bilingual RTL/LTR Native:</strong> Production-grade Arabic and English interfaces with fluid, mobile-first layout discipline.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>01.2 — Modular Mobile Applications (iOS &amp; Android)</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Resilient Field Operations:</strong> Offline-tolerant synchronization, predictable state management, and low-latency API contracts.</li>
+    <li><strong>Horizontal Scale:</strong> Clean separation between client presentation and versioned backend services for rapid feature iteration.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>01.3 — AI Workflow Automation &amp; Operational Agents</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Deterministic Integration:</strong> Custom AI agents wired directly into ERP, CRM, and document pipelines with human-in-the-loop guardrails.</li>
+    <li><strong>Measurable ROI:</strong> Targets repetitive operational bottlenecks, automated classification, and decision-support workflows rather than novelty wrappers.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>01.4 — Cybersecurity, Zero-Trust &amp; Data Compliance</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Defense in Depth:</strong> Database-enforced Row-Level Security (RLS), granular RBAC matrices, parameterized queries, and end-to-end encryption.</li>
+    <li><strong>Regional Readiness:</strong> Engineered for enterprise governance and data-protection standards across Egypt, KSA, UAE, and MENA.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>01.5 — Managed Cloud, Hardened VPS &amp; High-Availability Ops</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Zero-Downtime Pipelines:</strong> Containerized deployments, automated off-site encrypted backups, reverse-proxy hardening, and continuous uptime monitoring.</li>
+  </ul>
+</details>
+
+---
+
+### `02` // Contractual Delivery Protocol
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-pipeline-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-pipeline-light.svg?v=1" />
+    <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-pipeline-dark.svg?v=1" alt="Thaqip 5-Stage Contractual Delivery Protocol: Discovery, Sprints, Live Sandbox, Security Audit, Managed Deployment" width="100%" />
+  </picture>
+</div>
 
-  <img src="https://icon-marquee.giann.dev/v1/marquee?i=java,spring,php,laravel,python,fastapi,nodejs,nextjs,react,ts,astro,tailwind,flutter,postgres,mysql,redis,docker,linux,nginx&width=900" alt="Thaqip Tech Stack" />
+| Guarantee | Operational Reality |
+| :--- | :--- |
+| **Schedule Integrity** | Contractually binding milestone checkpoints—never open-ended retainer drift. |
+| **Live Sandbox Control** | Continuous staging access to verify every feature before production release. |
+| **Fixed, Clear Scope** | Transparent architecture specification and fixed budget with zero hidden fees. |
+| **Full Client Ownership** | Complete source code, infrastructure blueprints, and IP transfer upon handover. |
 
+---
+
+### `03` // Layered Architecture Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-stack-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-stack-light.svg?v=1" />
+    <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-stack-dark.svg?v=1" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
+  </picture>
 </div>
 
 ---
 
-## How We Deliver
+### `04` // Direct Channels
 
-```mermaid
-flowchart LR
-    A["01. Architecture & Discovery"] --> B["02. Milestone Sprints"]
-    B --> C["03. Live Sandbox Review"]
-    C --> D["04. Security & QA Audit"]
-    D --> E["05. Managed Deployment"]
-```
+| Channel | Endpoint | Purpose |
+| :--- | :--- | :--- |
+| **Web Portals** | [`thaqip.com`](https://thaqip.com) · [`thaqip.com/en`](https://thaqip.com/en) | Company overview, services &amp; Arabic/English portals |
+| **Engineering Desk** | [`contact@thaqip.com`](mailto:contact@thaqip.com) · [`info@thaqip.com`](mailto:info@thaqip.com) | RFPs, architecture reviews &amp; enterprise partnerships |
+| **Direct Line** | [`+20 110 816 4147`](https://wa.me/201108164147) | Immediate WhatsApp consultation |
+| **Base of Operations** | `Cairo, Egypt` | Serving enterprises &amp; venture startups across Egypt, KSA, UAE &amp; MENA |
 
-- **Schedule Integrity:** Contractually binding delivery milestones with defined review checkpoints.
-- **Operational Visibility:** Transparent progress tracking across every architectural and development phase.
-- **Fixed, Clear Pricing:** Predictable scope and budget with zero hidden surprises.
-- **Live Sandbox Control:** Continuous access to staging environments to test features before production release.
+<br />
 
----
-
-## Connect With Us
-
-- **Official Website:** [thaqip.com](https://thaqip.com) | [thaqip.com/en](https://thaqip.com/en)
-- **Business & Technical Inquiries:** [contact@thaqip.com](mailto:contact@thaqip.com) | [info@thaqip.com](mailto:info@thaqip.com)
-- **Direct Phone / WhatsApp:** [+20 110 816 4147](https://wa.me/201108164147)
-- **Headquarters:** Cairo, Egypt — Serving MENA Enterprises & Startups
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,45:0D9488,100:0F172A&height=120&section=footer" width="100%" alt="Thaqip Footer" />
+<div align="center">
+  <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-footer-dark.svg?v=1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-footer-light.svg?v=1" />
+      <img src="https://raw.githubusercontent.com/Thaqip-tech/.github/main/assets/thaqip-footer-dark.svg?v=1" alt="Thaqip — Engineered for Zero Downtime" width="100%" />
+    </picture>
+  </a>
+</div>
