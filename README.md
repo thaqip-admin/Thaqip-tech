@@ -3,13 +3,9 @@
   <!-- موجة علوية متحركة -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:0D9488,100:F97316&height=105&section=header" width="100%" alt="" />
 
-  <!-- الهيدر المخصص للشركة (Dark / Light) -->
+  <!-- الهيدر المخصص للشركة -->
   <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-dark.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-dark.svg?v=1" alt="Thaqip (ثاقب) — Enterprise Software Architecture, Multi-Tenant SaaS, AI Workflows & Zero-Trust Systems" width="100%" />
-    </picture>
+    <img src="./assets/thaqip-hero-dark.svg" alt="Thaqip (ثاقب) — Enterprise Software Architecture, Multi-Tenant SaaS, AI Workflows & Zero-Trust Systems" width="100%" />
   </a>
 
   <br />
@@ -21,20 +17,20 @@
 
 </div>
 
-<p>
-    <a href="https://thaqip.com">
-      <img src="https://img.shields.io/badge/Website-thaqip.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://thaqip.com/en">
-      <img src="https://img.shields.io/badge/English_Portal-thaqip.com%2Fen-0D9488?style=for-the-badge&logo=globe&logoColor=white" alt="English Portal" />
-    </a>
-    <a href="mailto:contact@thaqip.com">
-      <img src="https://img.shields.io/badge/Email-contact%40thaqip.com-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://wa.me/201108164147">
-      <img src="https://img.shields.io/badge/WhatsApp-%2B20_110_816_4147-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-    </a>
-  </p>
+<p align="center">
+  <a href="https://thaqip.com">
+    <img src="https://img.shields.io/badge/Website-thaqip.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://thaqip.com/en">
+    <img src="https://img.shields.io/badge/English_Portal-thaqip.com%2Fen-0D9488?style=for-the-badge&logo=globe&logoColor=white" alt="English Portal" />
+  </a>
+  <a href="mailto:contact@thaqip.com">
+    <img src="https://img.shields.io/badge/Email-contact%40thaqip.com-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/201108164147">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B20_110_816_4147-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+</p>
 
 ---
 
@@ -97,11 +93,7 @@
 ### `02` // Contractual Delivery Protocol
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-pipeline-dark.svg?v=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-pipeline-light.svg?v=1" />
-    <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-pipeline-dark.svg?v=1" alt="Thaqip 5-Stage Contractual Delivery Protocol: Discovery, Sprints, Live Sandbox, Security Audit, Managed Deployment" width="100%" />
-  </picture>
+  <img src="./assets/thaqip-pipeline-dark.svg" alt="Thaqip 5-Stage Contractual Delivery Protocol: Discovery, Sprints, Live Sandbox, Security Audit, Managed Deployment" width="100%" />
 </div>
 
 | Guarantee | Operational Reality |
@@ -116,11 +108,7 @@
 ### `03` // Layered Architecture Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-light.svg?v=1" />
-    <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=1" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
-  </picture>
+  <img src="./assets/thaqip-stack-dark.svg" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
 
   <br />
 
@@ -142,13 +130,9 @@
 <br />
 
 <div align="center">
-  <!-- الفوتر المخصص للشركة (Dark / Light) -->
+  <!-- الفوتر المخصص للشركة -->
   <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-dark.svg?v=1" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-light.svg?v=1" />
-      <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-dark.svg?v=1" alt="Thaqip — Engineered for Zero Downtime" width="100%" />
-    </picture>
+    <img src="./assets/thaqip-footer-dark.svg" alt="Thaqip — Engineered for Zero Downtime" width="100%" />
   </a>
 
   <!-- موجة سفلية متحركة -->
