@@ -1,4 +1,9 @@
 <div align="center">
+
+  <!-- موجة علوية متحركة -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:0D9488,100:F97316&height=105&section=header" width="100%" alt="" />
+
+  <!-- الهيدر المخصص للشركة (Dark / Light) -->
   <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-dark.svg?v=1" />
@@ -6,6 +11,14 @@
       <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-hero-dark.svg?v=1" alt="Thaqip (ثاقب) — Enterprise Software Architecture, Multi-Tenant SaaS, AI Workflows & Zero-Trust Systems" width="100%" />
     </picture>
   </a>
+
+  <br />
+
+  <!-- الكتابة المتحركة -->
+  <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=0D9488&center=true&vCenter=true&width=780&lines=Smarter+Software.+Stronger+Business.;Enterprise+Web%2C+Multi-Tenant+SaaS+%26+ERP%2FCRM;AI+Workflow+Automation+%26+Zero-Trust+Systems;Engineering+Solutions+for+Egypt%2C+KSA%2C+UAE+%26+MENA" alt="Thaqip Dynamic Tagline" />
+  </a>
+
 </div>
 
 <p align="center">
@@ -101,8 +114,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=1" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-light.svg?v=1" />
-    <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=2" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
+    <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-stack-dark.svg?v=1" alt="Thaqip Layered Technology Stack: Backend API, Interface and Mobile, Data Integrity, Cloud Hardening" width="100%" />
   </picture>
+
+  <br />
+
+  <!-- شريط لغات البرمجة والتقنيات المتحرك -->
+  <img src="https://icon-marquee.giann.dev/v1/marquee?i=java,spring,php,laravel,python,fastapi,nodejs,nextjs,react,ts,astro,tailwind,flutter,postgres,mysql,redis,docker,linux,nginx&width=900" alt="Thaqip Technology Stack Marquee" />
 </div>
 
 ---
@@ -119,6 +137,7 @@
 <br />
 
 <div align="center">
+  <!-- الفوتر المخصص للشركة (Dark / Light) -->
   <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-dark.svg?v=1" />
@@ -126,4 +145,7 @@
       <img src="https://raw.githubusercontent.com/Thaqip-tech/Thaqip-tech/main/assets/thaqip-footer-dark.svg?v=1" alt="Thaqip — Engineered for Zero Downtime" width="100%" />
     </picture>
   </a>
+
+  <!-- موجة سفلية متحركة -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,45:0D9488,100:0F172A&height=105&section=footer" width="100%" alt="" />
 </div>
