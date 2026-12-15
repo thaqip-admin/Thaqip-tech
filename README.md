@@ -2,7 +2,7 @@
 
   <!-- استبدل الرابط أدناه بمسار الشعار أو البانر داخل مستودع .github/assets/ -->
   <a href="https://thaqip.com">
-    <img src="https://thaqip.com/favicon.ico" alt="Thaqip Logo" width="84" height="84" />
+    <img src="[https://thaqip.com/favicon.ico](https://github.com/Thaqip-tech/.github/blob/main/assets/dark-hero-en.webp)" alt="Thaqip Logo" width="84" height="84" />
   </a>
 
   <h1>ثاقب | Thaqip</h1>
