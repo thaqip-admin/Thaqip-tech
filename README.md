@@ -21,20 +21,20 @@
 
 </div>
 
-<p align="center">
-  <a href="https://thaqip.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/THAQIP.COM-0F172A?style=flat-square&logo=googlechrome&logoColor=0D9488" alt="Thaqip Website" />
-  </a>
-  <a href="https://thaqip.com/en" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/ENGLISH_PORTAL-0F172A?style=flat-square&logo=globe&logoColor=0D9488" alt="English Portal" />
-  </a>
-  <a href="mailto:contact@thaqip.com">
-    <img src="https://img.shields.io/badge/TECHNICAL_BRIEF-0F172A?style=flat-square&logo=gmail&logoColor=F97316" alt="Technical Brief" />
-  </a>
-  <a href="https://wa.me/201108164147" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/WHATSAPP_DIRECT-0F172A?style=flat-square&logo=whatsapp&logoColor=22C55E" alt="WhatsApp Direct" />
-  </a>
-</p>
+<p>
+    <a href="https://thaqip.com">
+      <img src="https://img.shields.io/badge/Website-thaqip.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+    </a>
+    <a href="https://thaqip.com/en">
+      <img src="https://img.shields.io/badge/English_Portal-thaqip.com%2Fen-0D9488?style=for-the-badge&logo=globe&logoColor=white" alt="English Portal" />
+    </a>
+    <a href="mailto:contact@thaqip.com">
+      <img src="https://img.shields.io/badge/Email-contact%40thaqip.com-F97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://wa.me/201108164147">
+      <img src="https://img.shields.io/badge/WhatsApp-%2B20_110_816_4147-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    </a>
+  </p>
 
 ---
 
